@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: rgb(230, 198, 157);
+}
+
+/* ENCABEZADO */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    align-items: center;
+    background: white;
+}
+
+.logo {
+    color: #0099ff;
+    font-weight: bold;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #444;
+}
+
+
+/* HERO */
+.hero {
+    display: flex;
+    padding: 40px 60px;
+    align-items: center;
+    justify-content: space-between;
+    background: radial-gradient(circle at right, #ffa200, #ffd27f, white);
+    height: 80vh;
+}
+
+.hero img {
+    width: 350px;
+    border-radius: 15px;
+}
+
+.texto h1 {
+    font-size: 55px;
+    color: #00a6ff;
+    margin: 0;
+}
+
+button {
+    background-color: #00c3ff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* TARJETAS */
+.titulo {
+    text-align: center;
+}
+
+.tarjetas {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+.card {
+    width: 220px;
+    text-align: center;
+    padding: 15px;
+    background: #f7f7f7;
+    border-radius: 15px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* PROMOS */
+.promo-contenedor {
+    padding: 20px;
+    text-align: center;
+}
+
+.promo {
+    background: #ffeecc;
+    padding: 15px;
+    margin: 10px auto;
+    width: 60%;
+    border-radius: 10px;
+}
+
+/* FORMULARIOS */
+.form {
+    width: 300px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form input, .form textarea {
+    padding: 8px;
+    border: 1px solid gray;
+    border-radius: 8px;
+}

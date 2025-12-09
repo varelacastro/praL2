@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pedidos</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+<header>
+    <h2 class="logo">Pedidos</h2>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="menu.html">Menú</a>
+        <a href="promociones.html">Promociones</a>
+        <a href="pedidos.html">Pedidos</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+</header>
+
+<h1 class="titulo">Realiza tu Pedido</h1>
+
+<form class="form">
+    <label>Nombre:</label>
+    <input type="text" id="nombre">
+
+    <label>Platillo:</label>
+    <input type="text" id="platillo">
+
+    <label>Dirección:</label>
+    <input type="text" id="direccion">
+
+    <button type="button" onclick="confirmarPedido()">Enviar Pedido</button>
+
+    <p id="mensaje"></p>
+</form>
+
+</body>
+</html>
